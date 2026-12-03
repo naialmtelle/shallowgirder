@@ -8,34 +8,17 @@ void sum_evens() {
     (void)acc;
 }
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 extern "C" int lucid_boulder();
-extern "C" void swift_quartz();
-extern "C" void clever_crescent();
+extern "C" void misty_maple();
+extern "C" void bright_ripple();
+extern "C" void subtle_meadow();
+extern "C" void sable_signal();
 
 int main() {
     sum_evens();
-    swap_values();
-    greatest_divisor();
-    swift_quartz();
-    clever_crescent();
+    misty_maple();
+    bright_ripple();
+    subtle_meadow();
+    sable_signal();
     return lucid_boulder();
 }
